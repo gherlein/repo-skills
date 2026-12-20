@@ -1,3 +1,5 @@
+> **Archived.** These skills now live in [`repo/`](https://github.com/gherlein/skills/tree/main/repo) in [gherlein/skills](https://github.com/gherlein/skills).
+
 # repo-skills
 
 Repo hygiene and agent context skills: git, .gitignore, .llm/, onboarding context files and documentation.
